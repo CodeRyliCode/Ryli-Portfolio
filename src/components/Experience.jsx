@@ -21,10 +21,10 @@ const Experience = () => {
                     initial={{opacity: 0, x: 100}}
                     transition={{duration: 1}} className="w-full max-w-xl lg:w-3/4">
             <h6 className="mb-2 font-semibold">
-                {experience.role} - {" "}
-                <span className="text-sm text-purple-100">
-                    {experience.company}
-                </span>
+                {experience.role}{" · "}
+                {experience.link
+                    ? <a href={experience.link} target="_blank" rel="noopener noreferrer" className="text-sm text-purple-100 underline decoration-purple-500/50 hover:text-white">{experience.company}</a>
+                    : <span className="text-sm text-purple-100">{experience.company}</span>}
             </h6>
             {experience.description.map((line, index) => (
                 <p key={index} className="mb-4 text-neutral-400">{line}</p>

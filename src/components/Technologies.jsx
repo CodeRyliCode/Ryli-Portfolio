@@ -1,6 +1,7 @@
 import {RiReactjsLine} from "react-icons/ri";
 import {TbBrandTypescript} from "react-icons/tb";
-import {SiExpress, SiJavascript, SiMongodb} from "react-icons/si";
+import {SiExpress, SiJavascript, SiMongodb, SiNodedotjs, SiPython, SiDocker} from "react-icons/si";
+import {FaAws} from "react-icons/fa";
 import {FaJava} from "react-icons/fa";
 import {motion} from "framer-motion";
 
@@ -59,6 +60,18 @@ const Technologies = () => {
                             initial="initial"
                             animate="animate" className="rounded-2xl border-4 border-neutral-800 p-4">
                     <SiMongodb className="text-7xl text-green-500"/>
+                </motion.div>
+                            <motion.div variants={iconVariants(3)} initial="initial" animate="animate" className="rounded-2xl border-4 border-neutral-800 p-4">
+                    <SiNodedotjs className="text-7xl text-green-500"/>
+                </motion.div>
+                <motion.div variants={iconVariants(2.5)} initial="initial" animate="animate" className="rounded-2xl border-4 border-neutral-800 p-4">
+                    <SiPython className="text-7xl text-sky-400"/>
+                </motion.div>
+                <motion.div variants={iconVariants(2)} initial="initial" animate="animate" className="rounded-2xl border-4 border-neutral-800 p-4">
+                    <FaAws className="text-7xl text-orange-400"/>
+                </motion.div>
+                <motion.div variants={iconVariants(3)} initial="initial" animate="animate" className="rounded-2xl border-4 border-neutral-800 p-4">
+                    <SiDocker className="text-7xl text-blue-500"/>
                 </motion.div>
             </motion.div>
         </div>
